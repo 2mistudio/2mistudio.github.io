@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+
 @view-transition {
   navigation: auto;
     types: slide, forwards;
@@ -261,6 +262,7 @@ pre:hover .copy-btn:hover {
     font-weight: 500;
     font-family: "Space Grotesk", sans-serif;
     transform: translateY(-1.4rem);
+    margin-bottom: 1rem;
 }
 
 .button-top {
@@ -470,8 +472,27 @@ footer p {
 }
 
 
-
-
+main {
+    height: 18rem;
+    border-radius: 1.4rem;
+    overflow: hidden;
+    background-image: url(../css/learn/image/bg-main.webp);
+    background-repeat: no-repeat;
+    background-position: left center;
+    position: relative;
+    max-width: 1200px;
+}
+.main-title {
+    width: fit-content;
+    padding-top: 0.7rem;
+    padding-inline: 3rem;
+    border-top-left-radius: 1.1rem;
+    border-top-right-radius: 1.1rem;
+    background-color: #F8F4E8;
+    position: absolute;
+    bottom: 0;
+    left: 30px;
+}
 #page-css .sub-nav .css-home a {
     color: white;
     background-color: var(--prime-green);
@@ -607,7 +628,13 @@ h1 span.date {
     border-radius: 0.2rem; 
 }
 @media screen and (max-width:720px) {
-
+.main-title {
+    width: 90%;
+    padding-top: 0rem;
+    padding-inline: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+}
     figure {
         width: 100%;
         margin-block: 3rem;
